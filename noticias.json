@@ -1,0 +1,13 @@
+{
+  "nota": "Selección editorial de iDirectores. Para agregar una noticia, copie un bloque y cambie título, fuente, fecha (AAAA-MM-DD), url e imagen (opcional, URL de la imagen de portada). Las más recientes van primero.",
+  "items": [
+    {"title": "GRI propone un sistema global de reporte de sostenibilidad basado en un modelo «GRI + ISSB»", "source": "ESG Today", "date": "2026-12-07", "url": "https://www.esgtoday.com/gri-calls-for-global-sustainability-reporting-system-based-on-griissb-model/", "lang": "en", "image": ""},
+    {"title": "Sostenibilidad empresarial, avances de 2026 y desafíos para 2027", "source": "Expansión", "date": "2026-12-07", "url": "https://expansion.mx/opinion/2026/12/07/sostenibilidad-empresarial-avances-de-2026-y-desafios-para-2027", "image": ""},
+    {"title": "Riesgo climático: las aseguradoras de EE. UU. cobran 181.200 millones y recortan cobertura", "source": "Merca2", "date": "2026-12-05", "url": "https://www.merca2.es/2026/12/05/riesgo-climatico-aseguradoras-primas-2566556/", "image": ""},
+    {"title": "México prepara la próxima década de inversiones sostenibles", "source": "El Economista", "date": "2026-12-04", "url": "https://www.eleconomista.com.mx/los-especiales/mexico-prepara-proxima-decada-inversiones-sostenibles-20261204-847219.html", "image": ""},
+    {"title": "Bolsa de Valores de Colombia registra dinamismo en emisiones de bonos verdes", "source": "Diario del Sur", "date": "2026-12-02", "url": "https://www.diariodelsur.com.co/noticias/bolsa-de-valores-de-colombia-registra-dinamismo-en-emisiones-de-bonos-verdes", "image": ""},
+    {"title": "Costa Rica avanza en la implementación de su Taxonomía de Finanzas Sostenibles", "source": "Delfino.cr", "date": "2026-11-28", "url": "https://delfino.cr/2026/11/costa-rica-avanza-en-la-implementacion-de-su-taxonomia-de-finanzas-sostenibles", "image": ""},
+    {"title": "COP31 terminó sin acuerdo final y con menor representación para América Latina", "source": "El Carabobeño", "date": "2026-11-28", "url": "https://www.el-carabobeno.com/cop31-termino-sin-acuerdo-final-y-con-menor-representacion-para-america-latina/", "image": ""},
+    {"title": "Panamá: la SMV informa avances en la adopción de las NIIF S1 y S2 (Comunicado 26)", "source": "SMV Panamá", "date": "2026-11-12", "url": "https://supervalores.gob.pa/comunicado-26/", "image": ""}
+  ]
+}

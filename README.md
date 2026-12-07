@@ -22,6 +22,8 @@ img/                  Fotografías (Unsplash, licencia libre)
 pdfjs/                Visor de PDF (PDF.js de Mozilla, licencia Apache 2.0)
 api/chat.js           Función de la IA (OpenAI por defecto; Anthropic como alternativa)
 api/aviso-activacion.js   Función que envía el aviso por correo (Resend)
+api/noticias.js       Radar automático de noticias (Bing Noticias + imagen de portada; caché de 6 horas)
+noticias.json         Selección editorial de noticias (se edita a mano en GitHub)
 fuente/               Archivos fuente de index.html y el script para regenerarlo
 vercel.json           Configuración de Vercel (cabeceras, caché y duración de las funciones)
 package.json          Metadatos del proyecto (Node 20 o superior; sin dependencias)
@@ -105,6 +107,7 @@ Debe devolver texto. Si sale un error, consulte la tabla de la sección 8.
 - [ ] **Biblioteca:** abrir un documento muestra el PDF página por página. El botón ↓ PDF lo descarga.
 - [ ] **Pregúntele a la IA:** la respuesta aparece mientras se escribe y trae "Fuentes de la biblioteca". Al hacer clic en una fuente, se abre el PDF en la página citada.
 - [ ] **Formulario** ("¿Quiere trabajar esto con su board?"): una solicitud de prueba hace llegar un correo a contacto@governanceconsultants.com. Si se responde ese correo, la respuesta va a quien llenó el formulario.
+- [ ] **Noticias:** la cápsula "Lo que se está moviendo" muestra la selección y, debajo, el radar automático con imágenes de portada.
 - [ ] En celular la experiencia se ve bien.
 
 **c) Registros:** en Vercel, entre a **Deployments → (último) → Functions → Logs**.
@@ -129,6 +132,7 @@ Debe devolver texto. Si sale un error, consulte la tabla de la sección 8.
   1. Ponga el PDF en `docs/<id>.pdf` y su portada en `covers/<id>.jpg`.
   2. Agregue su registro en `clima-lib.json`: `id`, `title`, `org`, `year`, `cat`, `lang`, `kind`, `url`, `summary`, `pages` (el texto de cada página, que usan la IA y el buscador), `pdf` y `np` (número de páginas).
 - **Modelos de IA:** los modelos se retiran con el tiempo. Revise dos veces al año la página de deprecaciones de OpenAI (https://developers.openai.com/api/docs/deprecations) y, si hace falta, cambie `OPENAI_MODEL` u `OPENAI_MODEL_FAST` en Vercel, sin tocar el código. Después de cambiar un modelo, repita las pruebas de la sección 5.
+- **Noticias:** la cápsula "Lo que se está moviendo" muestra dos bloques. La *Selección de iDirectores* sale de `noticias.json`: para agregar una noticia, edite ese archivo en GitHub (copie un bloque y cambie título, fuente, fecha, url e imagen opcional) y guarde; Vercel publica solo. El *Radar automático* lo arma `api/noticias.js` cada seis horas; sus búsquedas se pueden cambiar con la variable `NOTICIAS_QUERIES` (separadas por `|`).
 - **Regulación:** el contenido tiene corte a diciembre de 2026. Conviene revisarlo cada trimestre.
 
 ## 8. Solución de problemas
