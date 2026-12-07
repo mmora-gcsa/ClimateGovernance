@@ -67,8 +67,14 @@ module.exports = async (req, res) => {
   }
   items.sort((a, b) => b.date - a.date);
   const top = items.slice(0, MAX);
-  await Promise.all(top.map(async it => { if (!it.image) { const html = await get(it.url, 3500, 250000); it.image = ogImage(html, it.url); } }));
+  // Selección editorial (noticias.json del mismo sitio): se completa la imagen de portada cuando falta.
+  let curated = [];
+  try {
+    const host = req.headers && (req.headers['x-forwarded-host'] || req.headers.host);
+    if (host) { const txt = await get('https://' + host + '/noticias.json', 4000, 200000); curated = (JSON.parse(txt).items || []).slice(0, 24); }
+  } catch (e) { curated = []; }
+  await Promise.all([...top, ...curated].map(async it => { if (!it.image && it.url) { const html = await get(it.url, 3500, 250000); it.image = ogImage(html, it.url); } }));
   res.setHeader('Cache-Control', 'public, s-maxage=21600, stale-while-revalidate=86400');
-  res.status(200).json({updated: new Date().toISOString(), items: top.map(it => ({title: it.title, url: it.url, source: it.source, date: it.date.toISOString().slice(0, 10), image: it.image || ''}))});
+  res.status(200).json({updated: new Date().toISOString(), curated, items: top.map(it => ({title: it.title, url: it.url, source: it.source, date: it.date.toISOString().slice(0, 10), image: it.image || ''}))});
 };
 module.exports._test = {parseRss, ogImage, KEY, EXC};
