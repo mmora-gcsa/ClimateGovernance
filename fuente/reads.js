@@ -27,7 +27,7 @@ CLIMA.read.welcome = `
 <p class="muted" style="font-size:14px">Antes de empezar, ubique a su board en el autodiagnóstico. Al final podrá ver la distancia entre el board que tiene y la que quiere tener.</p>`;
 
 CLIMA.read.m1 = `
-<p class="lead-q"><strong>La tesis:</strong> el clima dejó de ser un tema ético o ambiental y se volvió un riesgo financiero, previsible y sistémico. Lo que es previsible y material entra en el deber de diligencia del board. Delegarlo por completo en un área es delegar una parte de la estrategia.</p>
+<p class="lead-q">El clima dejó de ser un tema ético o ambiental y se volvió un riesgo financiero, previsible y sistémico. Lo que es previsible y material entra en el deber de diligencia del board. Delegarlo por completo en un área es delegar una parte de la estrategia.</p>
 <h3>Dos caras del riesgo, y una de oportunidad</h3>
 <p>Los <b>riesgos físicos</b> llegan como eventos agudos (inundaciones, incendios, sequías extremas) o como cambios crónicos (temperatura, estrés hídrico). Los <b>riesgos de transición</b> llegan por la regulación, la tecnología, el mercado y la reputación a medida que la economía se descarboniza. En la región, el riesgo de transición suele aparecer primero por un cliente o un financiador, no por la ley. Y la transición también abre mercados, productos y financiamiento en mejores condiciones.</p>
 <h3>No es igual para todos</h3>
@@ -42,7 +42,7 @@ CLIMA.read.m1 = `
 <p>La pregunta para un board no es si el clima es material para su empresa. Es si sabría explicar, por escrito y ante sus inversionistas, por qué no lo es.</p>`;
 
 CLIMA.read.m3 = `
-<p class="lead-q"><strong>La tesis:</strong> una meta climática es una promesa pública con consecuencias financieras y legales. El board debe escrutarla con el mismo estándar con que escruta una meta financiera, y supervisar la integridad de los datos climáticos con el mismo rigor que la de los estados financieros.</p>
+<p class="lead-q">Una meta climática es una promesa pública con consecuencias financieras y legales. El board debe escrutarla con el mismo estándar con que escruta una meta financiera, y supervisar la integridad de los datos climáticos con el mismo rigor que la de los estados financieros.</p>
 <h3>Escenarios: una prueba de resistencia, no una predicción</h3>
 <p>El análisis de escenarios evalúa si la estrategia resiste distintos futuros: una transición ordenada, una transición abrupta y tardía, o un mundo con más calentamiento y poca política. Para el board, la pregunta útil no es qué escenario es el correcto sino qué decisiones de hoy serían irreversibles en alguno de ellos. Los boards que lideran no esperan certezas: desarrollan la capacidad de navegar la incertidumbre con escenarios, análisis de sensibilidad y pruebas de estrés.</p>
 <h3>Del objetivo al plan de transición</h3>
@@ -66,7 +66,7 @@ CLIMA.read.m3 = `
 <div class="callout">Según la madurez de la organización, el board puede ir más allá del escrutinio: abrir relaciones estratégicas, fortalecer alianzas y respaldar a la administración para que los objetivos se conviertan en iniciativas medibles. Pero sin perder la frontera entre supervisar y gestionar.</div>`;
 
 CLIMA.read.m4 = `
-<p class="lead-q"><strong>La tesis:</strong> la pregunta no es cuánto debe hacer un board en clima, sino qué posicionamiento ha decidido tener y si su funcionamiento es coherente con él. La incoherencia más común es declarar liderazgo y operar como Cumplidor.</p>
+<p class="lead-q">La pregunta no es cuánto debe hacer un board en clima, sino qué posicionamiento ha decidido tener y si su funcionamiento es coherente con él. La incoherencia más común es declarar liderazgo y operar como Cumplidor.</p>
 <h3>Tres posicionamientos</h3>
 <table><tr><th></th><th>Cumplidor</th><th>Seguidor</th><th>Líder</th></tr>
 <tr><td><b>Rol del board</b></td><td>Perspectiva enfocada en el cumplimiento regulatorio.</td><td>Perspectiva informada de tendencias, gestión de riesgos y cumplimiento.</td><td>Enfoque proactivo y estratégico, informado de tendencias, riesgos y cumplimiento.</td></tr>
@@ -87,7 +87,7 @@ CLIMA.read.m4 = `
 <p class="muted" style="font-size:13.5px">Fuente: Governance Consultants, marco conceptual de climate governance para boards (2025), con base en Paine y Srinivasan, "How Robust Is Your Climate Governance?", Harvard Business Review (2024).</p>`;
 
 CLIMA.read.m5 = `
-<p class="lead-q"><strong>La tesis:</strong> los boards no fallan en clima por falta de interés. Fallan por la dinámica habitual de la mesa: tiempo limitado, conocimiento poco estructurado y la tendencia a delegar el tema en la administración. El resultado es que el clima se aborda como reporte y cumplimiento, sin pasar a la construcción conjunta y al aporte de valor.</p>
+<p class="lead-q">Los boards no fallan en clima por falta de interés. Fallan por la dinámica habitual de la mesa: tiempo limitado, conocimiento poco estructurado y la tendencia a delegar el tema en la administración. El resultado es que el clima se aborda como reporte y cumplimiento, sin pasar a la construcción conjunta y al aporte de valor.</p>
 <h3>Tres preguntas que toda board debe responder</h3>
 <ol><li>¿Cuál es el rol del board en la definición de la estrategia climática y de sostenibilidad?</li>
 <li>¿Cuáles son sus funciones y sus fronteras de responsabilidad?</li>
@@ -158,7 +158,7 @@ CLIMA.build = function(){
 };
 
 CLIMA.read.adapt = `
-<p class="lead-q"><strong>La tesis:</strong> la adaptación no es un tema de sostenibilidad. Es una decisión de capital. Cada vez que el board aprueba dónde construir, de qué proveedor depender o qué activo de larga vida comprar, está decidiendo cuánto riesgo físico acepta durante décadas.</p>
+<p class="lead-q">La adaptación no es un tema de sostenibilidad. Es una decisión de capital. Cada vez que el board aprueba dónde construir, de qué proveedor depender o qué activo de larga vida comprar, está decidiendo cuánto riesgo físico acepta durante décadas.</p>
 <h3>La región ya lo vivió</h3>
 <p>Entre finales de 2023 y comienzos de 2024, la sequía asociada a El Niño obligó al Canal de Panamá a reducir los tránsitos diarios, que normalmente rondan los 36, a entre 22 y 24. Navieras, exportadores e importadores de toda la región ajustaron rutas y costos. En Bogotá, el sistema Chingaza llegó en 2024 a niveles de llenado inéditos desde que entró en operación, y la ciudad tuvo racionamiento de agua durante un año, del 11 de abril de 2024 al 12 de abril de 2025. Ninguno de los dos fue un riesgo de "largo plazo": ambos llegaron a los resultados del trimestre.</p>
 <h3>Cómo se piensa el riesgo físico</h3>
