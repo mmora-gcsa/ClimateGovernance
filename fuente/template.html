@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Climate Governance · iDirectores</title>
+<meta name="description" content="Lo esencial para que los miembros de board lideren el gobierno climático. Cápsulas, herramientas y una IA que responde sus preguntas. iDirectores · Governance Consultants.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=Instrument+Sans:wght@400..700&display=swap" rel="stylesheet">
+<style>/*CSS*/</style>
+</head>
+<body>
+<nav class="nav"><div class="wrap">
+  <a class="brand" href="#" onclick="return false"><img src="img/logo.png" alt="iDirectores"><span>Climate Governance</span></a>
+  <div class="links"><button data-open="por-que">Por qué importa</button><button data-open="mapa">Regulación</button><button data-open="biblioteca">Biblioteca</button><button data-open="diag">Diagnóstico</button></div>
+  <div class="prog" id="prog"></div>
+  
+</div></nav>
+
+<header class="hero">
+  <div class="bg" style="background-image:url(img/hero.jpg)"></div>
+  <div class="in"><div class="wrap">
+    <div class="eb" style="margin-bottom:18px">Microcurso · Climate Governance Essentials</div>
+    <h1>El clima ya está en la agenda de su <em>board</em>.</h1>
+    <p class="sub">Lo esencial para gobernarlo, en el tiempo que usted tenga: cápsulas de pocos minutos, herramientas para su board y una IA que responde sus preguntas con base en una biblioteca curada.</p>
+    <div class="ask"><span class="ai">IA</span><input id="hask" placeholder="¿Qué le exige la NIIF S2 a mi board?" aria-label="Pregúntele a la IA"><button class="btn btn-o" id="haskb">Preguntar</button></div>
+    <div class="chips"><button class="chip" data-hq="¿Debo atar el bono del CEO a una meta climática?">¿Bono del CEO y clima?</button><button class="chip" data-hq="¿Qué cambió en Brasil y Chile con el reporte climático en 2026?">¿Qué cambió en 2026?</button><button class="chip" data-hq="¿Cómo escruto una meta net zero antes de aprobarla?">¿Cómo escruto una meta net zero?</button><button class="chip" data-hq="¿Necesita mi board un comité de sostenibilidad?">¿Comité de sostenibilidad?</button></div>
+    <div class="time"><span>¿Cuánto tiempo tiene hoy?</span>
+      <button data-time="t3">3 minutos<small>Una idea para la próxima sesión</small></button>
+      <button data-time="herramienta">10 minutos<small>Una herramienta para su board</small></button>
+      <button data-time="">Sin prisa<small>Explorar todo</small></button></div>
+  </div></div>
+</header>
+<div class="stripes" title="Franja decorativa"></div>
+
+<section class="sec" id="explorar"><div class="wrap">
+  <div class="sec-h rev"><div><div class="eb">Explore a su ritmo</div><h2 style="margin-top:10px">Empiece por donde quiera.</h2><p>No hay módulo 1. Cada cápsula se sostiene sola: elija por tema o por tiempo, o pregúntele directamente a la IA.</p></div>
+  <button class="btn btn-d" data-ai><span style="width:22px;height:22px;border-radius:7px;background:var(--o);color:var(--n950);display:grid;place-items:center;font-size:10px;font-weight:800">IA</span>Pregúntele a la IA</button></div>
+  <div id="cont"></div>
+  <div class="flt" id="flt"><button data-f="">Todo</button><button data-f="t3">4 minutos o menos</button><button data-f="lectura">Lecturas rápidas</button><button data-f="regulacion">Regulación</button><button data-f="herramienta">Herramientas</button></div>
+  <div class="bento" id="bento"></div>
+</div></section>
+
+<section class="credit"><div class="wrap"><span>Desarrollado por iDirectores a partir del marco de climate governance de <b style="color:#fff">Governance Consultants</b>.</span><a href="#activar">¿Quiere trabajar esto con su board? →</a></div></section>
+<footer><div class="wrap"><span>iDirectores · Climate Governance Essentials</span><span>Contenido con corte a noviembre de 2026: verifique la regulación vigente. La IA puede equivocarse. Fotografías: Unsplash.</span></div></footer>
+
+<div class="sheet" id="sheet"></div>
+<button class="fab" id="fab"><span class="ai">IA</span>Pregúntele a la IA</button>
+<aside class="drw" id="drw">
+  <div class="hd"><div class="r"><span class="ai" style="width:34px;height:34px;border-radius:10px;background:conic-gradient(from 200deg,var(--o),var(--o2),#ffd79a,var(--o));display:grid;place-items:center;color:var(--n950);font-weight:800;font-size:12px">IA</span><h3>Pregúntele a la IA<small>Responde con base en una biblioteca curada de climate governance</small></h3><button class="xb x" aria-label="Cerrar">×</button></div>
+  <div class="md"><button data-m="lib">Preguntar</button><button data-m="spar">Ensayar con la CEO</button><button data-m="prep">Preparar mi sesión</button></div></div>
+  <div class="ctxb hide" id="ctxb"></div>
+  <div class="msgs" id="msgs"></div>
+  <div class="inp"><textarea id="aiq" placeholder="Escriba su pregunta…"></textarea><button class="btn btn-o" id="aisend">Enviar</button></div>
+  <div class="disc">Herramienta de apoyo con IA: puede equivocarse. Verifique la norma vigente antes de decidir.</div>
+</aside>
+<script>/*JS*/</script>
+</body>
+</html>
